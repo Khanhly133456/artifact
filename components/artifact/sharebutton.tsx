@@ -10,7 +10,7 @@ export default function ShareButton() {
         await navigator.share({
           title: document.title,
           text: "Xem nội dung này nhé!",
-          url: "url",
+          url: url,
         });
       } catch (error) {
         // Người dùng bấm Cancel thì cũng vào đây
