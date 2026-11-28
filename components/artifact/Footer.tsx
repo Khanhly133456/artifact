@@ -10,17 +10,15 @@ export default function Footer() {
 
                     {/* Logo */}
                     <div>
-                        <h2 className="text-2xl font-bold tracking-wide text-[#D6B779]">
-                            DI SẢN
+                        <h2 className="text-xl font-bold tracking-wide text-[#D6B779]">
+                            NHÀ TRUYỀN THỐNG SƯ ĐOÀN 330
                         </h2>
                         <p className="text-xs tracking-[0.25em] mt-1 text-gray-400">
                             KHÔNG GIAN LƯU GIỮ KÝ ỨC
                         </p>
 
                         <p className="text-sm text-gray-400 mt-5 leading-7">
-                            Khám phá, tìm hiểu và lưu giữ những giá trị
-                            lịch sử, văn hóa thông qua hệ thống tra cứu
-                            hiện vật trực tuyến.
+                            Nơi lưu giữ, bảo tồn và giới thiệu những hiện vật, tư liệu quý giá, góp phần tái hiện chặng đường xây dựng, chiến đấu và trưởng thành của Sư đoàn.
                         </p>
                     </div>
 
