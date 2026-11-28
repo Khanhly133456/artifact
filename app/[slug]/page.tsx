@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 import Tag from "@/components/artifact/Tag";
-import ArtifactCarousel from "../../../components/artifact/Carousel";
+import ArtifactCarousel from "../../components/artifact/Carousel";
 import { Tag as TagIcon, Clock } from "lucide-react";
 import Detail from "@/components/artifact/Detail";
 import RelatedArtifacts from "@/components/artifact/RelatedArtifacts";

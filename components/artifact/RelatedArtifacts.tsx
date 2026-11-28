@@ -64,7 +64,7 @@ export default function RelatedArtifacts({ currentSlug }: Props) {
     };
 
     return (
-        <div className="w-full m-4">
+        <div className="m-4">
             <h1 className="text-2xl font-bold">
                 Hiện vật liên quan
             </h1>

@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import "../../../app/globals.css";
+import "../../app/globals.css";
 
 import { Be_Vietnam_Pro, Playfair_Display } from "next/font/google";
 import Header from "@/components/artifact/Header";
