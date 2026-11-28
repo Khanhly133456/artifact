@@ -24,3 +24,33 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+.ant-carousel .slick-prev,
+.ant-carousel .slick-next {
+  color: #f8a704 !important;
+  z-index: 10;
+}
+
+/* Icon mũi tên */
+.ant-carousel .slick-next {
+  right: 40px !important;
+  z-index: 10;
+}
+
+.ant-carousel .slick-prev {
+  left: 40px !important;
+  z-index: 10;
+}
+
+.ant-carousel .slick-next::after,
+.ant-carousel .slick-prev::after {
+  width: 22px !important;
+  height: 22px !important;
+}
+
+/* .ant-carousel .slick-prev::after {
+  border-width: 4px 0 0 4px !important;
+}
+
+.ant-carousel .slick-next::after {
+  border-width: 4px 0 0 4px !important;
+} */

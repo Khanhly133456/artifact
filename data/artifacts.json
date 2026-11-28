@@ -1,0 +1,316 @@
+[
+  {
+    "id": 1,
+    "slug": "sung-ak",
+    "title": "Súng AK",
+    "img": [
+      "/images/artifacts/1a_compressed - Copy.webp",
+      "/images/artifacts/1b_compressed - Copy.webp"
+    ],
+    "code": "1976 AD 2542",
+    "information": "",
+    "summary": "Chiến lợi phẩm của Trung đoàn BB3, thu được trong trận vận động tiến công tại Ki Ri Vong, tỉnh Tà Keo, Campuchia, ngày 21/12/1977."
+  },
+  {
+    "id": 2,
+    "slug": "sung-phong-luu-m79",
+    "title": "Súng phóng lựu M79",
+    "img": [
+      "/images/artifacts/2a_compressed - Copy.webp",
+      "/images/artifacts/2b_compressed - Copy.webp"
+    ],
+    "code": "182996",
+    "information": "Nguồn gốc: Mỹ sản xuất",
+    "summary": "Tóm tắt: Chiến lợi phẩm của Trung đoàn BB1, thu được trong trận vận động tiến công tại Ba Sa, tỉnh Tà keo, Campuchia, ngày 28/12/1977."
+  },
+  {
+    "id": 3,
+    "slug": "sung-trung-lien-m198",
+    "title": "Súng Trung liên M198",
+    "img": [
+      "/images/artifacts/3a_compressed - Copy.webp",
+      "/images/artifacts/3b_compressed - Copy.webp"
+    ],
+    "code": "647112",
+    "information": "",
+    "summary": "Chiến lợi phẩm của Sư đoàn thu được trong chiến tranh biên giới Tây Nam."
+  },
+  {
+    "id": 4,
+    "slug": "sung-p62",
+    "title": "Súng P62",
+    "img": [
+      "/images/artifacts/4a_compressed - Copy.webp",
+      "/images/artifacts/4b_compressed - Copy.webp"
+    ],
+    "code": "120268",
+    "information": "",
+    "summary": "Chiến lợi phẩm của Sư đoàn thu được trong chiến tranh biên giới Tây Nam."
+  },
+  {
+    "id": 5,
+    "slug": "sung-m72",
+    "title": "Súng M72",
+    "img": [
+      "/images/artifacts/5a_compressed - Copy.webp",
+      "/images/artifacts/5b_compressed - Copy.webp"
+    ],
+    "code": "",
+    "information": "",
+    "summary": "Chiến lợi phẩm của Sư đoàn thu được trong chiến tranh biên giới Tây Nam."
+  },
+  {
+    "id": 6,
+    "slug": "sung-h12",
+    "title": "Súng H12",
+    "img": [
+      "/images/artifacts/6a_compressed - Copy.webp",
+      "/images/artifacts/6b_compressed - Copy.webp"
+    ],
+    "code": "0222",
+    "information": "",
+    "summary": "Chiến lợi phẩm của Sư đoàn thu được trong chiến tranh biên giới Tây Nam."
+  },
+  {
+    "id": 7,
+    "slug": "sung-ar15",
+    "title": "Súng AR15",
+    "img": [
+      "/images/artifacts/7a_compressed - Copy.webp",
+      "/images/artifacts/7b_compressed - Copy.webp"
+    ],
+    "code": "1757528",
+    "information": "Nguồn gốc: Mỹ sản xuất",
+    "summary": "Chiến lợi phẩm của Trung đoàn BB3, thu được trong trận vận động phục kích trên lộ liên tỉnh Tiểu Cần - Cầu Kè (Trà Vinh), ngày 04/12/1974."
+  },
+  {
+    "id": 8,
+    "slug": "sung-dai-lien-m30",
+    "title": "Súng Đại liên M30",
+    "img": [
+      "/images/artifacts/8a_compressed - Copy.webp",
+      "/images/artifacts/8b_compressed - Copy.webp"
+    ],
+    "code": "361754",
+    "information": "Nguồn gốc: Mỹ sản xuất",
+    "summary": "Chiến lợi phẩm của Trung đoàn BB3, thu được trong trận tiến công chi khu Càn Long (Trà Vinh) Hòa Hậu Cứ, Trung đoàn B14 của Ngụy, đêm 23 rạng sáng ngày 24/4/1971."
+  },
+  {
+    "id": 9,
+    "slug": "sung-coi-60",
+    "title": "Súng Cối 60",
+    "img": [
+      "/images/artifacts/9a_compressed - Copy.webp",
+      "/images/artifacts/9b_compressed - Copy.webp"
+    ],
+    "code": "G00623",
+    "information": "",
+    "summary": "Chiến lợi phẩm của Tiểu đoàn BB306, Trung đoàn BB3 thu được trong trận tiến công phân khu Tân An, ngày 08/12/1974."
+  },
+  {
+    "id": 10,
+    "slug": "may-thong-tin-prc25",
+    "title": "Máy thông tin PRC25",
+    "img": [
+      "/images/artifacts/10a_compressed - Copy.webp"
+    ],
+    "code": "02010151",
+    "information": "",
+    "summary": "Chiến lợi phẩm của Tiểu đoàn BB307, Trung đoàn BB1 thu được trong trận phục kích tiêu diệt biệt kích Ngụy tại Rạch Rùa, xã Hòa Hưng huyện Gò Quao - Rạch Giá ( Kiên Giang), ngày 22/12/1970."
+  },
+  {
+    "id": 11,
+    "slug": "sung-sitten",
+    "title": "Súng SITTEN",
+    "img": [
+      "/images/artifacts/11a_compressed - Copy.webp",
+      "/images/artifacts/11b_compressed - Copy.webp"
+    ],
+    "code": "113345",
+    "information": "",
+    "summary": "Chiến lợi phẩm của Sư đoàn thu được trong chiến tranh biên giới Tây Nam."
+  },
+  {
+    "id": 12,
+    "slug": "sung-dai-lien-maxim",
+    "title": "Súng Đại liên MAXIM",
+    "img": [
+      "/images/artifacts/12a_compressed - Copy.webp",
+      "/images/artifacts/12b_compressed - Copy.webp"
+    ],
+    "code": "310454",
+    "information": "",
+    "summary": "Chiến lợi phẩm của Sư đoàn thu được trong chiến tranh biên giới Tây Nam."
+  },
+  {
+    "id": 13,
+    "slug": "sung-trung-lien-dau-bac",
+    "title": "Súng Trung liên đầu bạc ",
+    "img": [
+      "/images/artifacts/13a_compressed - Copy.webp",
+      "/images/artifacts/13b_compressed.webp"
+    ],
+    "code": "W2998",
+    "information": "",
+    "summary": "Chiến lợi phẩm của Sư đoàn thu được trong chiến tranh biên giới Tây Nam."
+  },
+  {
+    "id": 14,
+    "slug": "ken-thuc-quan",
+    "title": "Kèn thúc quân",
+    "img": [
+      "/images/artifacts/14a_compressed.webp",
+      "/images/artifacts/14b_compressed - Copy.webp"
+    ],
+    "code": "",
+    "information": "",
+    "summary": "Của Tiểu đoàn BB307, trung đoàn BB1 trong kháng chiến chống pháp."
+  },
+  {
+    "id": 15,
+    "slug": "ma-tau",
+    "title": "Mã tấu",
+    "img": [
+      "/images/artifacts/15a_compressed.webp",
+      "/images/artifacts/15b_compressed.webp"
+    ],
+    "code": "",
+    "information": "",
+    "summary": "Của Tiểu đoàn BB307, trung đoàn BB1 trong kháng chiến chống pháp."
+  },
+  {
+    "id": 16,
+    "slug": "ong-nhom",
+    "title": "Ống nhòm",
+    "img": [
+      "/images/artifacts/16a_compressed.webp"
+    ],
+    "code": "",
+    "information": "",
+    "summary": "Kỷ vật của trung tá Hồ Chiến Thắng, nguyên Phó Sư đoàn trưởng, thu được của Pôn pốt trong trận đánh khu vực Đầm Chích, Vĩnh Điều, Giang Thành, ngày 13,14/6/1977."
+  },
+  {
+    "id": 17,
+    "slug": "ba-lo-my",
+    "title": "Ba lô Mỹ",
+    "img": [
+      "/images/artifacts/17a_compressed.webp"
+    ],
+    "code": "",
+    "information": "Chất liệu: Vải\nMàu sắc: Xám\nNgười tặng: Đại úy Nguyễn Văn Trẩm, cựu chiến binh Ban liên lạc trung đoàn 3, nguyên Phó Chủ nhiệm Chính trị Trung đoàn 3; sđt: 0382456123; đ/c: số 257/CĐ, đường Phạm Hùng, phường Long Châu, tỉnh Vĩnh Long.\nNgày tặng: 08/9/2026.\nNgười tiếp nhận: Đại tá Lê Văn Giúp, Phó Chính ủy Sư đoàn.\nTài liệu kèm theo: Biên bản tiếp nhận hiện vật, kỷ vật chiến đấu được hiến tặng số 01/BB-SĐ, ngày 08/9/2026",
+    "summary": "Kỷ vật của Đại úy Nguyễn Văn Trẩm, cựu chiến binh Ban liên lạc trung đoàn 3, nguyên Phó Chủ nhiệm Chính trị Trung đoàn 3, thu được của địch tại trận đánh Tiểu khu Vĩnh Long ngày 30/4/1975, tặng nhân dịp kỷ niệm 50 năm ngày Truyền thống Sư đoàn (21/9/1976 - 21/9/2026) và đón nhận Huân chương Bảo vệ Tổ quốc Hạng Nhất."
+  },
+  {
+    "id": 18,
+    "slug": "mu-ke-pi",
+    "title": "Mũ Kê Pi",
+    "img": [
+      "/images/artifacts/18a_compressed.webp"
+    ],
+    "code": "",
+    "information": "Chất liệu: Vải\nMàu sắc: Xám\nNgười tặng: Gia đình của Trung tướng Nguyễn Đệ (Ba Trung), nguyên Tư lệnh Quân khu 9, nguyên Sư đoàn trưởng đầu tiên.\nNgày tặng: 10/9/2026.",
+    "summary": "Kỷ vật của Trung tướng - Anh hùng Lực lượng vũ trang nhân dân Nguyễn Đệ (Ba Trung), nguyên Tư lệnh Quân khu 9, nguyên Sư đoàn trưởng đầu tiên đã sử dụng chiếc mũ này trong thời gian công tác tại Sư đoàn (9/1976 - 6/1977), được gia đình tặng nhân dịp kỷ niệm 50 năm ngày Truyền thống Sư đoàn (21/9/1976 - 21/9/2026) và đón nhận Huân chương Bảo vệ Tổ quốc Hạng Nhất."
+  },
+  {
+    "id": 19,
+    "slug": "ong-nhom-2",
+    "title": "Ống nhòm",
+    "img": [
+      "/images/artifacts/19a_compressed.webp",
+      "/images/artifacts/19b_compressed.webp"
+    ],
+    "code": "",
+    "information": "Màu sắc: Đen\nNgười tặng: Gia đình của Trung tướng Nguyễn Đệ (Ba Trung), nguyên Tư lệnh Quân khu 9, nguyên Sư đoàn trưởng đầu tiên.\nNgày tặng: 10/9/2026.",
+    "summary": "Kỷ vật của Trung tướng - Anh hùng Lực lượng vũ trang nhân dân Nguyễn Đệ (Ba Trung), nguyên Tư lệnh Quân khu 9, nguyên Sư đoàn trưởng đầu tiên đã sử dụng trong thời gian thực hiện nghĩa vụ quốc tế ở Campuchia, được gia đình tặng nhân dịp kỷ niệm 50 năm ngày Truyền thống Sư đoàn (21/9/1976 - 21/9/2026) và đón nhận Huân chương Bảo vệ Tổ quốc Hạng Nhất."
+  },
+  {
+    "id": 20,
+    "slug": "ong-nghe",
+    "title": "Ống nghe",
+    "img": [
+      "/images/artifacts/20_compressed.webp"
+    ],
+    "code": "",
+    "information": "",
+    "summary": "Do Quân y Trung đoàn BB3 cấp phát trang bị cho Đại tá - Anh hùng Lực lượng vũ trang nhân dân Nguyễn Tấn Đang (Tư Đang), nguyên Chủ nhiệm Quân y Trung đoàn BB3 từ năm 1963 - 1975."
+  },
+  {
+    "id": 21,
+    "slug": "khan-ran",
+    "title": "Khăn rằn",
+    "img": [
+      "/images/artifacts/21_compressed.webp"
+    ],
+    "code": "",
+    "information": "Chất liệu chính: Vải\nMàu sắc: Xanh da trời xen kẻ trắng",
+    "summary": "Khăn rằn của Má Út Bình “Bà má Chính ủy” tặng cán bộ, chiến sĩ Sư đoàn nhân dịp kỷ niệm 40 năm ngày Truyền thống Sư đoàn (21/9/1976 - 21/9/2016)."
+  },
+  {
+    "id": 22,
+    "slug": "bo-anh-ky-niem-06-anh",
+    "title": "Bộ ảnh kỷ niệm (06 ảnh)",
+    "img": [
+      "/images/artifacts/22_compressed.webp"
+    ],
+    "code": "",
+    "information": "Người tặng: Đại tá Phạm Minh Tài (Ba Tài), nguyên Phó Sư đoàn trưởng về Chính trị (nay là Chính ủy) (9/1991 - 5/1998).\nNgày tặng: 21/9/2026.\nTài liệu kèm theo: Một mảnh giấy được viết tay bằng mực xanh gồm 02 phần: các ảnh nầy là…, và phần góp ý quyển lịch sử Sư đoàn (như trong ảnh).",
+    "summary": "06 ảnh kỷ niệm chụp gồm đ/c Phạm Hồng Lợi, Sư đoàn trưởng và đ/c Phạm Minh Tài, phó Sư đoàn trưởng về Chính trị, cùng Đoàn cán bộ chỷ huy 04 cơ quan Sư đoàn, cán bộ chỉ huy 03 Trung đoàn đi thực địa các điểm cao trên Núi Phú Cường, Núi Nhọn, Núi Cậu, Núi Đất, Núi Bà Vãi, theo tuyến Biên giới Việt Nam - Campuchia thuộc huyện Tịnh Biên - An Giang năm 1992, tặng nhân dịp kỷ niệm 50 năm ngày Truyền thống Sư đoàn (21/9/1976 - 21/9/2026) và đón nhận Huân chương Bảo vệ Tổ quốc Hạng Nhất."
+  },
+  {
+    "id": 23,
+    "slug": "tranh",
+    "title": "Tranh",
+    "img": [
+      "/images/artifacts/23_compressed.webp"
+    ],
+    "code": "",
+    "information": "",
+    "summary": ""
+  },
+  {
+    "id": 24,
+    "slug": "huy-hieu",
+    "title": "Huy Hiệu",
+    "img": [
+      "/images/artifacts/24_compressed.webp"
+    ],
+    "code": "",
+    "information": "",
+    "summary": ""
+  },
+  {
+    "id": 25,
+    "slug": "sach",
+    "title": "Sách",
+    "img": [
+      "/images/artifacts/25a_compressed.webp",
+      "/images/artifacts/25b_compressed.webp",
+      "/images/artifacts/25c_compressed.webp"
+    ],
+    "code": "",
+    "information": "",
+    "summary": ""
+  },
+  {
+    "id": 26,
+    "slug": "bo-anh-ky-niem-06-anh",
+    "title": "Bài Phát biểu",
+    "img": [
+      "/images/artifacts/26_compressed.webp"
+    ],
+    "code": "",
+    "information": "",
+    "summary": "Bài phát biểu của Thượng tướng Nguyễn Văn Gấu, Ủy viên Trung ương Đảng, Ủy viên Quân ủy Trung ương, Thứ trưởng Bộ Quốc phòng, phát biểu tại Lễ kỷ niệm 50 năm Ngày Truyền thống (21/9/1976 - 21/9/2026) và đón nhận Huân chương Bảo vệ Tổ quốc Hạng Nhất của Sư đoàn."
+  },
+  {
+    "id": 27,
+    "slug": "thu",
+    "title": "Thư",
+    "img": [
+      "/images/artifacts/27_compressed.webp"
+    ],
+    "code": "",
+    "information": "",
+    "summary": ""
+  }
+]
