@@ -32,7 +32,7 @@ export default function RelatedArtifacts({ currentSlug }: Props) {
             title: item.title,
             code: item.code,
             imageUrl: item.img[0] ?? "",
-            href: `/tra-cuu-hien-vat/${item.slug}`,
+            href: `/${item.slug}`,
         })
     );
 
