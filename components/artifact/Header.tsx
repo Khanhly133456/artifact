@@ -6,7 +6,7 @@ import Image from "next/image";
 export default function Header() {
 
     return (
-        <div className="flex items-center justify-between text-[#805818] px-6 py-4">
+        <div className="flex items-center justify-between text-[#805818] px-6 py-4 animate-fade-in-up">
             {/* Logo + tên */}
             <div className="flex items-center">
                 <Image

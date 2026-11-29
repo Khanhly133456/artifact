@@ -95,9 +95,10 @@ export default function Artifact({ params }: PageProps) {
     return (
         <Suspense
             fallback={
-                <div className="min-h-screen flex items-center justify-center">
-                    Đang tải...
-                </div>
+                <></>
+                // <div className="min-h-screen flex items-center justify-center">
+                //     Đang tải...
+                // </div>
             }
         >
             <ArtifactPageContent params={params} />

@@ -6,8 +6,6 @@ import {
   Tag,
   type LucideIcon,
 } from 'lucide-react';
-// import RenderContent from '../RenderContent';
-import { useState } from 'react';
 
 export interface ArtifactDetailItem {
   id: string;
@@ -27,8 +25,6 @@ const ArtifactDetails: React.FC<ArtifactDetailsProps> = ({
   items,
   className = '',
 }) => {
-  console.log("items", items)
-  const [showContent, setShowContent] = useState(false);
   return (
     <div
       className={`max-w-md m-4 bg-[#FCF9F4] border border-[#EFE8DC] rounded-xl p-6 shadow-sm font-sans ${className}`}
