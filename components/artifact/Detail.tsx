@@ -1,5 +1,5 @@
 "use client"
-import React from 'react';
+import React, { useState } from 'react';
 import {
   BookOpen,
   Layers,
@@ -25,6 +25,7 @@ const ArtifactDetails: React.FC<ArtifactDetailsProps> = ({
   items,
   className = '',
 }) => {
+  const [select, setSelect] = useState<boolean>(false);
   return (
     <div
       className={`max-w-md m-4 bg-[#FCF9F4] border border-[#EFE8DC] rounded-xl p-6 shadow-sm font-sans ${className}`}
@@ -50,18 +51,18 @@ const ArtifactDetails: React.FC<ArtifactDetailsProps> = ({
           </div>
         </div>
         {items.code &&
-        <div className="flex items-start py-3.5 border-b border-[#EFE8DC] last:border-b-0">
-          <div className="flex items-center justify-center w-6 h-6 rounded-full bg-[#F5EBDC] text-[#5C4628] shrink-0 mr-3.5 mt-0.5">
-            <Tag className="w-4 h-4 stroke-[2]" aria-hidden="true" />
-          </div>
+          <div className="flex items-start py-3.5 border-b border-[#EFE8DC] last:border-b-0">
+            <div className="flex items-center justify-center w-6 h-6 rounded-full bg-[#F5EBDC] text-[#5C4628] shrink-0 mr-3.5 mt-0.5">
+              <Tag className="w-4 h-4 stroke-[2]" aria-hidden="true" />
+            </div>
 
-          <div className="w-[125px] shrink-0 font-semibold text-[#231F1E] text-[15px] leading-snug pt-1">
-            Số hiệu
-          </div>
-          <div className="flex-1 text-[#3D3734] text-[15px] leading-snug pt-1">
-            {items.code}
-          </div>
-        </div>}
+            <div className="w-[125px] shrink-0 font-semibold text-[#231F1E] text-[15px] leading-snug pt-1">
+              Số hiệu
+            </div>
+            <div className="flex-1 text-[#3D3734] text-[15px] leading-snug pt-1">
+              {items.code}
+            </div>
+          </div>}
         {items.information && (
           <>
             <div className="flex items-start py-3.5 border-b border-[#EFE8DC] last:border-b-0">
@@ -75,8 +76,19 @@ const ArtifactDetails: React.FC<ArtifactDetailsProps> = ({
               <div className="w-[125px] shrink-0 font-semibold text-[#231F1E] text-[15px] leading-snug pt-1">
                 Thông tin khác
               </div>
-              <div className="flex-1 text-[#3D3734] text-[15px] leading-snug pt-1 whitespace-pre-line">
-                {items.information}
+              <div>
+                <div
+                  className={`flex-1 text-[#3D3734] text-[15px] leading-snug pt-1 whitespace-pre-line ${select ? '' : 'line-clamp-4'
+                    }`}
+                >   
+                  {items.information}
+                </div>
+                <button
+                  onClick={() => setSelect(!select)}
+                  className="text-[#007BFF] hover:text-[#0056b3]"
+                >
+                  {select ? 'Ẩn bớt' : 'Đọc tiếp'}
+                </button>
               </div>
             </div>
           </>
