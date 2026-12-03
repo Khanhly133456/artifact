@@ -76,9 +76,8 @@ async function ArtifactPageContent({ params }: PageProps) {
     const artifact = artifacts.find(
         (item) => item.slug === slug
     );
-
     if (!artifact) {
-        return <div>Không tìm thấy hiện vật</div>;
+        return <div className="text-center text-gray-500">Không tìm thấy hiện vật</div>;
     }
 
     return (
@@ -96,9 +95,6 @@ export default function Artifact({ params }: PageProps) {
         <Suspense
             fallback={
                 <></>
-                // <div className="min-h-screen flex items-center justify-center">
-                //     Đang tải...
-                // </div>
             }
         >
             <ArtifactPageContent params={params} />

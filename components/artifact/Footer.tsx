@@ -32,14 +32,6 @@ export default function Footer() {
                                 <span>📍</span>
                                 <span>Phòng Chính Trị</span>
                             </li>
-                            <li className="flex gap-3">
-                                <span>✉</span>
-                                <span></span>
-                            </li>
-                            <li className="flex gap-3">
-                                <span>☎</span>
-                                <span></span>
-                            </li>
                         </ul>
                     </div>
 

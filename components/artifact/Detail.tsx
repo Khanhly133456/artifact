@@ -30,7 +30,7 @@ const ArtifactDetails: React.FC<ArtifactDetailsProps> = ({
     return () => {
       setSelect(false);
     };
-  }, []);
+  },[]);
   return (
     <>
       <div
@@ -82,7 +82,7 @@ const ArtifactDetails: React.FC<ArtifactDetailsProps> = ({
             <div className=" items-start py-3.5 border-b border-[#EFE8DC] last:border-b-0">
               <div>
                 <div
-                  className={`flex-1 text-[#3D3734] text-[15px] leading-snug pt-1 whitespace-pre-line ${select ? '' : 'line-clamp-4'
+                  className={`flex-1 text-[#3D3734] text-[15px] pt-1 whitespace-pre-line ${select ? '' : 'line-clamp-4'
                     }`}
                 >
                   {items.information}
