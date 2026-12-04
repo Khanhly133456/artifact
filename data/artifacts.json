@@ -326,26 +326,26 @@
   },
   {
     "id": 29,
-    "slug": "min-2",
-    "title": "",
+    "slug": "min-pomz-2",
+    "title": "Mìn POMZ-2",
     "img": [
       "/images/artifacts/30a_compressed.webp",
       "/images/artifacts/30b_compressed.webp"
     ],
     "code": "",
-    "information": "",
-    "summary": ""
+    "information": "• Phân loại: mìn chống bộ binh, văng mảnh, gắn cọc.\n• Thuốc nổ: khoảng 75 g TNT.\n• Đường kính thân: 60 mm.\n• Chiều cao thân / khối lượng: bản POMZ-2 có thân cao 130 mm, nặng khoảng 2,3 kg; bản POMZ-2M có thân cao 107 mm.",
+    "summary": "Mìn POMZ-2 là loại mìn sát thương văng mảnh chống bộ binh gắn cọc do Liên Xô phát triển từ thời Thế chiến II, thường được gọi dân dã là mìn dứa hoặc mìn khóm do hình dáng bên ngoài. Đây là hiện vật thuộc dòng vũ khí quân sự được sử dụng trong lịch sử."
   },
   {
     "id": 30,
     "slug": "min-dh10",
-    "title": "Mìn DH10",
+    "title": "Mìn ĐH10",
     "img": [
       "/images/artifacts/DSC_0331_compressed.webp"
     ],
     "code": "",
-    "information": "",
-    "summary": ""
+    "information": "Nguồn gốc và quá trình phát triển\n• Được nghiên cứu, phát triển dựa trên nền tảng thuốc nổ sẵn có và yêu cầu thiết kế mìn phóng mảnh định hướng.\n• Được chế tạo lần đầu vào khoảng năm 1963 tại Xưởng Quân giới Bến Cát (Bình Dương). Sau đó, Xưởng Z26 (Bộ Chỉ huy Miền) và các đơn vị quân giới tiếp tục nghiên cứu, thử nghiệm và sản xuất phục vụ chiến đấu.",
+    "summary": "Mìn định hướng ĐH10 (hay MĐH10) là một hiện vật thuộc lịch sử ngành Quân giới Việt Nam trong thời kỳ kháng chiến chống Mỹ. Loại mìn này gắn liền với quá trình nghiên cứu, chế tạo và phát triển vũ khí trong nước."
   },
   {
     "id": 31,
@@ -355,7 +355,65 @@
       "/images/artifacts/DSC_0333_compressed.webp"
     ],
     "code": "",
+    "information": "Đặc điểm cơ bản\n• Khối lượng và thuốc nổ: Nặng khoảng 1,35 kg, chứa khoảng 105 g thuốc nổ TNT.\n• Cấu tạo: Vỏ kim loại dạng hình trụ.\n• Cơ chế hoạt động: Thuộc dòng hiện vật mìn chống bộ binh, có cơ chế kích hoạt cơ học.\n• Đặc điểm lịch sử: Là một loại vũ khí được sản xuất tại Trung Quốc.",
+    "summary": "Mìn K69 (còn gọi là Type 69 hoặc KP-2) là loại mìn chống bộ binh do Trung Quốc sản xuất. Đây là hiện vật phản ánh đặc điểm của các loại vũ khí được sử dụng trong chiến tranh."
+  },
+  {
+    "id": 32,
+    "slug": "bao-dac-biet",
+    "title": "Báo đặc biệt",
+    "img": [
+      "/images/artifacts/bao_dac_biet (1).jpg",
+      "/images/artifacts/bao_dac_biet (2).jpg",
+      "/images/artifacts/bao_dac_biet (3).jpg",
+      "/images/artifacts/bao_dac_biet (4).jpg",
+      "/images/artifacts/bao_dac_biet (5).jpg",
+      "/images/artifacts/bao_dac_biet (6).jpg"
+    ],
+    "code": "",
     "information": "",
-    "summary": ""
+    "summary": "Báo Quân Khu 9 ra số báo đặc biệt: Số 1457 phát hành ngày 21/9/2026 chào mừng kỷ niệm 50 năm ngày truyền thống Sư Đoàn (21/9/1976 – 21/9/2026)"
+  },
+  {
+    "id": 33,
+    "slug": "dac-san",
+    "title": "Đặc san",
+    "img": [
+      "/images/artifacts/dac_san.jpg",
+      "/images/artifacts/DSC_0357_compressed.webp"
+    ],
+    "code": "",
+    "information": "",
+    "summary": "Ấn phẩm đặc biệt đặc san chào mừng kỷ niệm 40 năm và 50 năm ngày truyền thống Sư Đoàn."
+  },
+  {
+    "id": 34,
+    "slug": "truyen-tap-ca-khuc",
+    "title": "Truyền tập ca khúc",
+    "img": [
+      "/images/artifacts/truyentapcakhuc (3).jpg",
+      "/images/artifacts/truyentapcakhuc (4).jpg",
+      "/images/artifacts/truyentapcakhuc (5).jpg",
+      "/images/artifacts/truyentapcakhuc (6).jpg",
+      "/images/artifacts/truyentapcakhuc (7).jpg",
+      "/images/artifacts/truyentapcakhuc (1).jpg",
+      "/images/artifacts/truyentapcakhuc (2).jpg"
+    ],
+    "code": "",
+    "information": "",
+    "summary": "Ấn phẩm đặc biệt đặc san chào mừng kỷ niệm 40 năm và 50 năm ngày truyền thống Sư Đoàn."
+  },
+  {
+    "id": 35,
+    "slug": "sang-kien-cai-tien-mo-hinh-hoc-cu",
+    "title": "Sáng kiến cải tiến mô hình học cụ",
+    "img": [
+      "/images/artifacts/DSC_0328_compressed.webp",
+      "/images/artifacts/DSC_0329_compressed.webp",
+      "/images/artifacts/DSC_0330.jpg"
+    ],
+    "code": "",
+    "information": "",
+    "summary": "Gồm có: quả đạn B40 và Ống sử lý mìn không nổ phục vụ cho công tác huấn luyện chiến sĩ."
   }
 ]
