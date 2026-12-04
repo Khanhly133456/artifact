@@ -22,19 +22,6 @@ export default function Footer() {
                         </p>
                     </div>
 
-                    {/* Contact */}
-                    <div>
-                        <h3 className="font-semibold text-white mb-5">
-                            Liên hệ
-                        </h3>
-                        <ul className="space-y-4 text-sm text-gray-400">
-                            <li className="flex gap-3">
-                                <span>📍</span>
-                                <span>Phòng Chính Trị</span>
-                            </li>
-                        </ul>
-                    </div>
-
                 </div>
 
                 {/* Divider */}

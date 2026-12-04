@@ -314,14 +314,26 @@
     "summary": ""
   },
   {
-    "id": 29,
-    "slug": "min-type-72a",
-    "title": "Mìn Type 72A (Anti-personnel Blast Mine)",
+    "id": 28,
+    "slug": "min-652a",
+    "title": "Mìn 652A",
     "img": [
       "/images/artifacts/29_compressed.webp"
     ],
     "code": "",
     "information": "- Cấu tạo vỏ: Vỏ bằng nhựa cứng, màu xanh lục; mặt trên có lớp cao su mềm.\n- Đặc điểm nhận dạng: Thiết kế nhỏ gọn, sử dụng chủ yếu vật liệu phi kim.\n- Khả năng phát hiện: Có thể khó phát hiện bằng một số loại máy dò kim loại thông thường.\n- Bối cảnh lịch sử: Theo thông tin tư liệu được cung cấp, loại mìn này từng xuất hiện trong các bãi mìn tại khu vực biên giới Thái Lan - Campuchia và trong chiến sự ở Campuchia. Bộ đội Việt Nam thời kỳ này cũng sử dụng một số tên gọi dân gian như \"mìn 65-2A\" hoặc \"mìn cóc nhựa\" để chỉ các loại mìn có vỏ nhựa nhỏ gọn.",
     "summary": "Mìn Type 72A được giới thiệu là một loại mìn sát thương bộ binh có vỏ bằng nhựa, thuộc nhóm vũ khí sử dụng trong chiến tranh. Đặc điểm đáng chú ý của loại mìn này là kết cấu nhỏ gọn và thành phần vật liệu phi kim. Hiện vật phản ánh tính chất nguy hiểm của các loại vật liệu nổ còn sót lại sau chiến tranh."
+  },
+  {
+    "id": 29,
+    "slug": "min-2",
+    "title": "",
+    "img": [
+      "/images/artifacts/30a_compressed.webp",
+      "/images/artifacts/30b_compressed.webp"
+    ],
+    "code": "",
+    "information": "",
+    "summary": ""
   }
 ]
