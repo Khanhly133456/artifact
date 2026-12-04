@@ -335,5 +335,27 @@
     "code": "",
     "information": "",
     "summary": ""
+  },
+  {
+    "id": 30,
+    "slug": "min-dh10",
+    "title": "Mìn DH10",
+    "img": [
+      "/images/artifacts/DSC_0331_compressed.webp"
+    ],
+    "code": "",
+    "information": "",
+    "summary": ""
+  },
+  {
+    "id": 31,
+    "slug": "min-k69",
+    "title": "Mìn K69",
+    "img": [
+      "/images/artifacts/DSC_0333_compressed.webp"
+    ],
+    "code": "",
+    "information": "",
+    "summary": ""
   }
 ]
